@@ -1,0 +1,6 @@
+{
+  "name": "Receipt Vocab — GWC MART #10",
+  "description": "เกมทายคำศัพท์ภาษาอังกฤษแบบเติมช่องว่างสไตล์ใบเสร็จคาเฟ่สุดน่ารัก เล่นรอบละ 10 คำ พร้อมคำใบ้สองภาษาและสติกเกอร์เฉลย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
